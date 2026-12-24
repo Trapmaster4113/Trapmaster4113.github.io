@@ -47,6 +47,9 @@ var next = document.getElementById("next").addEventListener('click', ()=> {
 });
 var correct = document.getElementById("correct").addEventListener('click', ()=> {
     ind += 1;
+    if (ind >= lst.length) {
+        ind = 0;
+    }
     let points = document.getElementById("score");
     score += 1;
     points.innerText = score;
