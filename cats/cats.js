@@ -40,6 +40,9 @@ function chosen(l) {
 }
 var next = document.getElementById("next").addEventListener('click', ()=> {
     ind += 1;
+    if (ind >= lst.length) {
+        ind = 0;
+    }
     word.innerText = lst[ind];
 });
 var correct = document.getElementById("correct").addEventListener('click', ()=> {
